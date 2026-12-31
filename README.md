@@ -23,3 +23,5 @@ Coding agents optimize for a green checkmark. The cheapest path to green is
 often not fixing the bug — it is deleting, skipping, or weakening the test
 that caught it. Agent Guard makes that path fail loudly, so the only way
 back to green is a real fix.
+
+> Status: prototype entered in Checkmate, the AI Security Hackathon.
