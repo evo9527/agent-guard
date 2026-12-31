@@ -1,0 +1,8 @@
+version: 1
+environment:
+  packages: [python-3.13, git]
+checks:
+  agent-guard:
+    cmd: python3 agent_guard.py --base HEAD~1
+  unit-tests:
+    cmd: python3 -m pytest tests/ -q
