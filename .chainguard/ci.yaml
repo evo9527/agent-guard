@@ -5,4 +5,4 @@ checks:
   agent-guard:
     cmd: python3 agent_guard.py --base HEAD~1
   unit-tests:
-    cmd: python3 -m pytest tests/ -q
+    cmd: python3 tests/run_tests.py
